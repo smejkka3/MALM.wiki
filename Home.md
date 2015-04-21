@@ -55,3 +55,4 @@ Anemita
 
 can we borrow computers from UFRGS?
 can we borrow old CRT monitors?
+Can we borrow VGA cable
