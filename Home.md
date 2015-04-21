@@ -1,5 +1,4 @@
-# MALM
-Media Art Lab Mercosul 2015
+# Media Art Lab Mercosul 2015
 
 # Exhibits
 
