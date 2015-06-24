@@ -1,6 +1,6 @@
 Welcome to the MALM wiki!
 
-**[[SPyramide aneb twitter monitor|#Spyramide (Twitter monitor)]]**
+**[[SPyramide or twitter monitor|#Spyramide (Twitter monitor)]]**
 
 **[[3D Printer|3D Printer]]**
 
